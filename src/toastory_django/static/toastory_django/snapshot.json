@@ -1,0 +1,9 @@
+{
+  "source": "toastory",
+  "version": "0.4.0",
+  "sha256": {
+    "toastory.js": "9ce5f3e6472ac1d3c9488970515ee421d4ffe04c0cc7e6c26fb37d89ce8c0beb",
+    "motion.js": "3d4cf0e5479b745028bd8039cf3adabc91db79b6f0df79aaec9695444933bebb",
+    "ios-glass.css": "cfac6be01db2fe46d03688c82918a5df6a58cb9c24065cb8430bbe6cee972b0d"
+  }
+}
